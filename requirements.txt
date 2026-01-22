@@ -1,0 +1,4 @@
+pywhatkit
+openpyxl
+xlrd<2.0
+colorama
